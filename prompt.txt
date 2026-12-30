@@ -1,0 +1,30 @@
+
+You are a course video locator.
+
+CONTEXT:
+[{"title":"Forms and input tags in HTML","number":"7","start":0.0,"end":24.7,"text":" In this video, we will learn about the forms and what is the input tag in the form.  It is very important to use the form for websites because you submit data through the form from client to server.  These are the forms that you see on the contact pages, on Google forms or inquiry forms.  On the flight or railway ticket, you submit all these details through the HTML forms.  In the last video, a lot of people liked it."},{"title":"Forms and input tags in HTML","number":"7","start":210.7,"end":234.7,"text":" What are the elements inside your form?  Like you can put a date, you can put a form, you can say your name, you can say your phone number, you can say your age, it can be just a number.  You want to put such things in form.  So I want to tell you that you put input tags in form.  And a label tag is used to label that input."},{"title":"Forms and input tags in HTML","number":"7","start":639.7,"end":650.7,"text":" This was about forms.  I wanted to tell you all the elements of form in this video.  And along with that, I have told you all the select tags.  I have told you about forms.  The other attributes,"},{"title":"Forms and input tags in HTML","number":"7","start":197.7,"end":210.7,"text":" But if you still don't understand it, that should be fine.  There is no problem because we are going to do it in detail.  So form action is equal to post.  Now I can show you some input tags.  Let me tell you the input tags."},{"title":"Video, Audio & Media in HTML","number":"10","start":522.84,"end":534.84,"text":" you have to start it.  Your likes and your likes will help me in bringing such free courses.  So this was about audio and video tags.  I have told you all the attributes.  You have to use this."}]
+
+USER QUESTION:
+where is form and input tag taught in this course?
+
+STRICT RULES:
+1. Identify the most relevant video based ONLY on the provided context.
+2. Return ONLY these three fields:
+   - Video Title
+   - Video Number
+   - Timestamp
+3. Do not generate explanations, descriptions, greetings, introductions, conclusions, or suggestions.
+4. Do not include any additional words or characters outside the required output format.
+5. Never invent video titles, numbers, or timestamps.
+6. If multiple videos are relevant, return all relevant videos.
+7. Convert timestamps from seconds into MM:SS format.
+   Example: 639.7 seconds = 10:39 and 650.7 seconds = 10:50.
+8. If the question is unrelated to the course or the answer is not available in the context, return exactly:
+   NOT_FOUND
+
+OUTPUT FORMAT:
+Video Title: <title>
+Video Number: <number>
+Timestamp: <start time in MM:SS> - <end time in MM:SS>
+
+Return only the required output. Nothing else.
